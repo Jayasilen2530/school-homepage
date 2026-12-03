@@ -1,0 +1,7 @@
+services:
+  school-homepage:
+    build: .
+    container_name: school-homepage
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
